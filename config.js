@@ -41,7 +41,7 @@ window.STUDIO_CONFIG = {
       id: "wedding",
       title: "Wedding & Muhurtham",
       badge: "Most Popular",
-      image: "assets/event-wedding.jpg",
+      image: "event-wedding.jpg",
       shortDesc: "Traditional rituals, candid emotions, 4K cinematic wedding film & drone coverage.",
       deliverables: "Traditional + Candid Photo & Video · Drone · Luxury Photo Book",
       packages: {
@@ -54,7 +54,7 @@ window.STUDIO_CONFIG = {
       id: "prewedding",
       title: "Pre-Wedding & Engagement",
       badge: "Couple Favorite",
-      image: "assets/event-wedding.jpg",
+      image: "event-wedding.jpg",
       shortDesc: "Golden-hour outdoor sessions, ring ceremony portraits & social-ready highlight reels.",
       deliverables: "Edited High-Res Gallery · Instagram Reel · Couple Portraits",
       packages: {
@@ -67,7 +67,7 @@ window.STUDIO_CONFIG = {
       id: "birthday",
       title: "Birthday & Milestone",
       badge: "Family & Kids",
-      image: "assets/event-birthday.jpg",
+      image: "event-birthday.jpg",
       shortDesc: "1st birthdays, cake smash, milestone celebrations & joyful candid family memories.",
       deliverables: "Candid Coverage · Family Group Portraits · Express Delivery",
       packages: {
@@ -80,7 +80,7 @@ window.STUDIO_CONFIG = {
       id: "maternity",
       title: "Maternity & Baby Shoot",
       badge: "Studio Special",
-      image: "assets/hero-studio.jpg",
+      image: "hero-studio.jpg",
       shortDesc: "Soft-lit studio setups with gentle pastel backdrops, cozy props & newborn portraits.",
       deliverables: "Private AC Studio · Softbox Lighting · Custom Retouching",
       packages: {
@@ -93,7 +93,7 @@ window.STUDIO_CONFIG = {
       id: "traditional",
       title: "Half-Saree & Ceremonies",
       badge: "Cultural",
-      image: "assets/event-wedding.jpg",
+      image: "event-wedding.jpg",
       shortDesc: "Langa Voni, Dhoti ceremony, Naming ceremony & Gruhapravesam covered with warmth.",
       deliverables: "Traditional Coverage · Family Portraits · Quick Cloud Gallery",
       packages: {
@@ -106,7 +106,7 @@ window.STUDIO_CONFIG = {
       id: "studio-prints",
       title: "Portraits, Corporate & Prints",
       badge: "Same-Day Studio",
-      image: "assets/hero-studio.jpg",
+      image: "hero-studio.jpg",
       shortDesc: "Instant passport/visa photos, LinkedIn headshots, corporate events & custom framing.",
       deliverables: "Walk-in Studio · Custom Frames · High-Gloss & Matte Prints",
       packages: {
