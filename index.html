@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Click Photo Studio · Tanuku — Event Photography &amp; Portraits</title>
+  <meta
+    name="description"
+    content="Click Photo Studio in Tanuku, Andhra Pradesh. Order wedding, pre-wedding, birthday, maternity, traditional ceremony, and studio portrait photography."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle neat ambient studio background -->
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Click Photo Studio Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+            <path d="M4 7h3l2-2h6l2 2h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z" />
+            <circle cx="12" cy="13" r="3.5" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong data-config="name">Click Photo Studio</strong>
+          <small>Tanuku · Andhra Pradesh</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#events">Event Types</a>
+        <a href="#order">Order Event</a>
+        <a href="#connect">Links &amp; Contact</a>
+        <a href="#location">Tanuku Studio</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" id="nav-whatsapp" href="#" target="_blank" rel="noopener">
+          WhatsApp
+        </a>
+        <a class="btn btn-primary btn-sm" href="#order">Order Event</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Neat Studio Background -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img
+          src="assets/hero-studio.jpg"
+          alt="Minimalist sunlit interior of Click Photo Studio in Tanuku with camera and soft linen backdrop"
+          class="hero-img"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            Tanuku, Andhra Pradesh · Studio &amp; Event Photography
+          </span>
+
+          <h1 id="hero-title">
+            Every Celebration Framed with <em>Quiet Elegance.</em>
+          </h1>
+
+          <p class="hero-subtitle">
+            Welcome to <strong>Click Photo Studio</strong>. From grand South Indian weddings and
+            golden-hour pre-weddings to birthdays, maternity shoots, and instant studio portraits in
+            Tanuku — choose your event type and order your session in seconds.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#order" class="btn btn-accent">
+              Order Event Type
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#" id="hero-whatsapp-btn" target="_blank" rel="noopener" class="btn btn-outline-light">
+              Chat on WhatsApp
+            </a>
+            <a href="#" id="hero-ig-btn" target="_blank" rel="noopener" class="btn btn-outline-light">
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Studio Links & Details Ribbon -->
+        <div class="hero-info-strip" aria-label="Quick studio details">
+          <a href="#location" class="strip-item">
+            <span class="strip-label">Location</span>
+            <strong class="strip-value">Tanuku, AP 534211</strong>
+          </a>
+          <a href="#" id="strip-ig-link" target="_blank" rel="noopener" class="strip-item">
+            <span class="strip-label">Instagram ID</span>
+            <strong class="strip-value" data-config="instagramHandle">@clickphotostudio.tanuku</strong>
+          </a>
+          <a href="#" id="strip-wa-link" target="_blank" rel="noopener" class="strip-item">
+            <span class="strip-label">WhatsApp Number</span>
+            <strong class="strip-value" data-config="whatsappDisplay">+91 98765 43210</strong>
+          </a>
+          <button type="button" class="strip-item strip-button" id="copy-studio-link-btn">
+            <span class="strip-label">Studio Link</span>
+            <strong class="strip-value">Copy Share Link ↗</strong>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Types Catalog -->
+    <section class="section" id="events" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Event Photography &amp; Studio Sessions</span>
+            <h2 id="events-heading">Choose &amp; Order by Event Type</h2>
+          </div>
+          <p class="section-desc">
+            Select any event category below to pre-fill your booking order, view deliverables, or
+            message our Tanuku studio directly on WhatsApp.
+          </p>
+        </div>
+
+        <div class="events-grid" id="events-grid">
+          <!-- Populated cleanly from config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Order the Event Type Section -->
+    <section class="section section-tinted" id="order" aria-labelledby="order-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Instant Event Booking Desk</span>
+            <h2 id="order-heading">Order Your Event Coverage</h2>
+          </div>
+          <p class="section-desc">
+            Pick your event type, choose a package tier, and send your booking straight to our
+            WhatsApp or generate an instant order confirmation card.
+          </p>
+        </div>
+
+        <div class="order-layout">
+          <!-- Order Form -->
+          <form class="order-card" id="event-order-form" novalidate>
+            <div class="form-block">
+              <label class="form-label">1. Select Event Type</label>
+              <div class="event-pill-grid" id="event-pill-grid" role="radiogroup" aria-label="Event Type">
+                <!-- Populated from config.js -->
+              </div>
+              <select id="event-type-select" name="eventType" class="sr-only" aria-label="Event Type Select"></select>
+            </div>
+
+            <div class="form-block">
+              <label class="form-label">2. Select Package Tier</label>
+              <div class="tier-grid" role="radiogroup" aria-label="Package Tier">
+                <button type="button" class="tier-option is-active" data-tier="Essential">
+                  <strong>Essential</strong>
+                  <span>Clean classic coverage</span>
+                </button>
+                <button type="button" class="tier-option" data-tier="Signature">
+                  <strong>Signature</strong>
+                  <span>Candid + 4K Highlights</span>
+                </button>
+                <button type="button" class="tier-option" data-tier="Royal">
+                  <strong>Royal</strong>
+                  <span>Full Cinema + Drone</span>
+                </button>
+              </div>
+              <p class="tier-detail" id="tier-detail-text"></p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label" for="event-date">3. Event Date</label>
+                <input type="date" id="event-date" name="eventDate" required />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="event-venue">Venue / Area (Tanuku &amp; Nearby)</label>
+                <input
+                  type="text"
+                  id="event-venue"
+                  name="venue"
+                  placeholder="e.g., Tanuku Town, Velpur, Relangi"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label" for="customer-name">4. Your Name</label>
+                <input
+                  type="text"
+                  id="customer-name"
+                  name="customerName"
+                  placeholder="Full name"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="customer-phone">Your WhatsApp / Phone</label>
+                <input
+                  type="tel"
+                  id="customer-phone"
+                  name="customerPhone"
+                  placeholder="+91 98XXX XXXXX"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="event-notes">5. Notes or Special Requests (Optional)</label>
+              <textarea
+                id="event-notes"
+                name="notes"
+                rows="3"
+                placeholder="Timings, number of guests, drone request, album preference..."
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-whatsapp" id="order-whatsapp-btn">
+                Send Order on WhatsApp
+              </button>
+              <button type="submit" class="btn btn-primary">
+                Confirm Order Summary
+              </button>
+            </div>
+
+            <!-- Inline Booking Confirmation Banner -->
+            <div class="order-receipt" id="order-receipt" hidden>
+              <div class="receipt-header">
+                <span class="receipt-badge">Order Request Ready</span>
+                <strong id="receipt-ref">Ref: CPS-0000</strong>
+              </div>
+              <p id="receipt-message" class="receipt-text"></p>
+              <div class="receipt-actions">
+                <button type="button" class="btn btn-sm btn-ghost" id="copy-receipt-btn">
+                  Copy Order Details
+                </button>
+                <a href="#" id="receipt-wa-link" target="_blank" rel="noopener" class="btn btn-sm btn-whatsapp">
+                  Open in WhatsApp ↗
+                </a>
+              </div>
+            </div>
+          </form>
+
+          <!-- Live Order Summary & Contact Card -->
+          <aside class="summary-column">
+            <div class="summary-card">
+              <div class="summary-image-wrap">
+                <img id="summary-image" src="assets/event-wedding.jpg" alt="Selected event preview" />
+                <span class="summary-badge" id="summary-badge">Most Popular</span>
+              </div>
+
+              <div class="summary-body">
+                <span class="summary-kicker">Live Order Preview</span>
+                <h3 id="summary-title">Wedding &amp; Muhurtham</h3>
+                <p class="summary-deliverables" id="summary-deliverables"></p>
+
+                <dl class="summary-list">
+                  <div>
+                    <dt>Package</dt>
+                    <dd id="summary-tier">Essential</dd>
+                  </div>
+                  <div>
+                    <dt>Date</dt>
+                    <dd id="summary-date">Not selected yet</dd>
+                  </div>
+                  <div>
+                    <dt>Location / Venue</dt>
+                    <dd id="summary-venue">Tanuku &amp; Surrounding Areas</dd>
+                  </div>
+                </dl>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-direct">
+                  <p>Prefer to talk directly? Reach Click Photo Studio:</p>
+                  <div class="direct-pills">
+                    <a href="#" id="summary-wa-pill" target="_blank" rel="noopener" class="direct-pill">
+                      <span>WhatsApp</span>
+                      <strong data-config="whatsappDisplay">+91 98765 43210</strong>
+                    </a>
+                    <a href="#" id="summary-ig-pill" target="_blank" rel="noopener" class="direct-pill">
+                      <span>Instagram</span>
+                      <strong data-config="instagramHandle">@clickphotostudio.tanuku</strong>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Official Links Hub -->
+    <section class="section" id="connect" aria-labelledby="connect-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Official Studio Links</span>
+            <h2 id="connect-heading">Connect with Click Photo Studio</h2>
+          </div>
+          <p class="section-desc">
+            Save our official Instagram ID, WhatsApp booking number, and shareable studio link.
+          </p>
+        </div>
+
+        <div class="links-grid">
+          <a href="#" id="card-ig-link" target="_blank" rel="noopener" class="link-card">
+            <div class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <span class="link-label">Instagram ID</span>
+            <strong class="link-value" data-config="instagramHandle">@clickphotostudio.tanuku</strong>
+            <span class="link-cta">View Portfolio &amp; Reels →</span>
+          </a>
+
+          <a href="#" id="card-wa-link" target="_blank" rel="noopener" class="link-card">
+            <div class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M21 11.5a8.5 8.5 0 0 1-12.55 7.47L3 20.5l1.56-5.2A8.5 8.5 0 1 1 21 11.5Z" />
+              </svg>
+            </div>
+            <span class="link-label">WhatsApp Number</span>
+            <strong class="link-value" data-config="whatsappDisplay">+91 98765 43210</strong>
+            <span class="link-cta">Message for Instant Quote →</span>
+          </a>
+
+          <button type="button" id="card-copy-link" class="link-card link-card-button">
+            <div class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+              </svg>
+            </div>
+            <span class="link-label">Website &amp; Booking Link</span>
+            <strong class="link-value" id="display-site-link">clickphotostudio.tanuku</strong>
+            <span class="link-cta">Copy Studio Link →</span>
+          </button>
+
+          <a href="#" id="card-map-link" target="_blank" rel="noopener" class="link-card">
+            <div class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21Z" />
+                <circle cx="12" cy="9.5" r="2.5" />
+              </svg>
+            </div>
+            <span class="link-label">Studio Location</span>
+            <strong class="link-value">Tanuku, AP 534211</strong>
+            <span class="link-cta">Open Google Maps →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tanuku Location & Map Section -->
+    <section class="section section-tinted" id="location" aria-labelledby="location-heading">
+      <div class="container">
+        <div class="location-card">
+          <div class="location-details">
+            <span class="section-kicker">Visit Us in Person</span>
+            <h2 id="location-heading">Click Photo Studio — Tanuku</h2>
+            <p class="location-address">
+              <strong data-config="addressLine1">Near Main Road, Rashtrapati Road Junction</strong><br />
+              <span data-config="addressLine2">Tanuku, West Godavari District, Andhra Pradesh 534211</span>
+            </p>
+
+            <div class="location-meta">
+              <div class="meta-row">
+                <span>Studio Hours</span>
+                <strong data-config="hours">Open Daily · 9:00 AM – 9:00 PM</strong>
+              </div>
+              <div class="meta-row">
+                <span>Service Area</span>
+                <strong>Tanuku, Velpur, Relangi, Attili, Tadepalligudem &amp; All AP</strong>
+              </div>
+              <div class="meta-row">
+                <span>WhatsApp</span>
+                <strong data-config="whatsappDisplay">+91 98765 43210</strong>
+              </div>
+              <div class="meta-row">
+                <span>Instagram ID</span>
+                <strong data-config="instagramHandle">@clickphotostudio.tanuku</strong>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a href="#" id="directions-btn" target="_blank" rel="noopener" class="btn btn-primary">
+                Get Directions to Tanuku Studio
+              </a>
+              <a href="#order" class="btn btn-ghost">Book an Event</a>
+            </div>
+          </div>
+
+          <div class="location-map">
+            <iframe
+              id="tanuku-map-frame"
+              title="Map showing Click Photo Studio location in Tanuku, Andhra Pradesh"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Tanuku,Andhra+Pradesh+534211&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-config="name">Click Photo Studio</strong>
+        <p>Tanuku, Andhra Pradesh · Event Photography, Portraits &amp; Cinematic Films</p>
+      </div>
+      <div class="footer-links">
+        <a href="#events">Events</a>
+        <a href="#order">Order</a>
+        <a href="#" id="footer-ig" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" id="footer-wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#" id="footer-map" target="_blank" rel="noopener">Tanuku Map</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
