@@ -41,7 +41,7 @@ window.STUDIO_CONFIG = {
       id: "wedding",
       title: "Wedding & Muhurtham",
       badge: "Most Popular",
-      image: "/event-wedding.jpg",
+      image: "event-wedding.jpg",
       shortDesc: "Traditional rituals, candid emotions, 4K cinematic wedding film & drone coverage.",
       deliverables: "Traditional + Candid Photo & Video · Drone · Luxury Photo Book",
       packages: {
